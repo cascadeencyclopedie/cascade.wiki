@@ -19,7 +19,8 @@ Ce Wiki contient des informations essentielles pour comprendre, utiliser et cont
 - **[Politique de sécurité](Security.md)** : Comment signaler une vulnérabilité de manière responsable.
 - **[Premiers pas](FirstSteps.md)** : Conseils pour les nouveaux contributeurs.
 - **[FAQ](FAQ.md)** : Réponses aux questions fréquentes sur le projet.
-
+- [Référentiel GitHub](https://github.com/cascade-encyclopedie/cascade)
+- [Rejoignez-nous sur Discord](INSERER_LIEN_DISCORD_VALIDE)
 ## Comment contribuer
 
 Nous accueillons les contributions de tous, qu’il s’agisse de code, de contenu ou d’idées. Consultez notre [référentiel GitHub](https://github.com/cascade-encyclopedie/cascade) pour commencer. Rejoignez également notre communauté sur [Discord](INSERER_LIEN_DISCORD_VALIDE) pour discuter et collaborer.
