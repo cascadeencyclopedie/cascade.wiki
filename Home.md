@@ -3,7 +3,7 @@
 
 ## Présentation
 
-Cascadeソー Cascade Encyclopédie est une encyclopédie collaborative open source dédiée à la diffusion libre et accessible du savoir. Notre mission est de fournir une plateforme sans publicité, sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), axée sur la qualité et l’indépendance éditoriale.
+Cascade Cascade Encyclopédie est une encyclopédie collaborative open source dédiée à la diffusion libre et accessible du savoir. Notre mission est de fournir une plateforme sans publicité, sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), axée sur la qualité et l’indépendance éditoriale.
 
 ### Objectifs du projet
 - Offrir une base de connaissances gratuite et accessible à tous.
