@@ -1,0 +1,8 @@
+- [Accueil](Home)
+- [Guide de contribution](Contributing)
+- [Installation](Installation)
+- [Politique de sécurité](Security)
+- [Premiers pas](FirstSteps)
+- [FAQ](FAQ)
+- [Référentiel GitHub](https://github.com/cascade-encyclopedie/cascade)
+- [Rejoignez-nous sur Discord](INSERER_LIEN_DISCORD_VALIDE)
